@@ -1,0 +1,10 @@
+apiVersion: guard.yummy-clouds.io/v1alpha1
+kind: KubeGuard
+metadata:
+  name: kubeguard-sample
+  namespace: default
+spec:
+  targetNamespaces:
+    - default
+  rules:
+    checkResourceLimits: true
